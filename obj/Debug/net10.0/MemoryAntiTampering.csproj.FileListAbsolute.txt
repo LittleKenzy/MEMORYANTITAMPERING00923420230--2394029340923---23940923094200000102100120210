@@ -1,0 +1,14 @@
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\bin\Debug\net10.0\MemoryAntiTampering.exe
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\bin\Debug\net10.0\MemoryAntiTampering.deps.json
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\bin\Debug\net10.0\MemoryAntiTampering.runtimeconfig.json
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\bin\Debug\net10.0\MemoryAntiTampering.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\bin\Debug\net10.0\MemoryAntiTampering.pdb
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.AssemblyInfoInputs.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.AssemblyInfo.cs
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.csproj.CoreCompileInputs.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\refint\MemoryAntiTampering.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.pdb
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\MemoryAntiTampering.genruntimeconfig.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\MemoryAntiTampering\MemoryAntiTampering\obj\Debug\net10.0\ref\MemoryAntiTampering.dll
